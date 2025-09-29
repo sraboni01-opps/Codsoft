@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Online Portfolio</title>
+    <link rel="stylesheet" href="hello.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Online Portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#about">ABOUT ME</a></li>
+                    <li><a href="#">SERVICES</a></li>
+                    <li><a href="#">SKILL</a></li>
+                    <li><a href="#">TESTIMONIAL</a></li>
+                    <li><a href="#">EXPERIENCE</a></li>
+                    <li><a href="#">WORKS</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>SRABONI DULEY</h2>
+            <p>Hi, I am a Professional Developer and ICT Degree holder. I have five years of experience in the IT Sector as an ICT Lecturer.</p>
+            <button id="hireBtn">Hire Me</button>
+            <div id="contactInfo" class="hidden">
+                <p>Contact: <a href="mailto:sraboniduley01@gmail.com">sraboniduley01@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/sraboni-duley-6b4461359" target="_blank" rel="noopener">Sraboni Duley</a></p>
+            </div>
+        </div>
+        <img src="bmw app.jpg" alt="Profile Image" class="hero-img" />
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="model.jpeg" alt="Profile" class="about-img" />
+            <div class="about-text">
+                <h3>ABOUT ME</h3>
+                <p>I am a Developer blending expertise with industry know-how to guide your next property development.</p>
+                <p>
+                    Software Developers use software development languages and tools to write, edit, maintain, and test computer software.
+                    Software Developers follow the Software Development Life Cycle (SDLC) to plan, design, build, deploy software
+                    applications. They create apps for mobile, apps for web, and innovate solutions for business.
+                </p>
+                <a href="Resume.pdf" download class="resume-btn">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const hireBtn = document.getElementById('hireBtn');
+        const contactInfo = document.getElementById('contactInfo');
+        hireBtn.addEventListener('click', () => {
+            if (contactInfo.classList.contains('hidden')) {
+                contactInfo.classList.remove('hidden');
+            } else {
+                contactInfo.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
